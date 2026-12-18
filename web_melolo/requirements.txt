@@ -1,0 +1,8 @@
+streamlit==1.68.0
+transformers==5.24.1
+torch
+pandas
+altair
+scikit-learn
+wordcloud
+openpyxl
